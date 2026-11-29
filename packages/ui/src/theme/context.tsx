@@ -101,6 +101,7 @@ const names = new Map(
     oxocarbon: "Oxocarbon",
     palenight: "Palenight",
     phosphor: "Phosphor",
+    "phosphor-color": "Phosphor Color",
     poimandres: "Poimandres",
     rosepine: "Rose Pine",
     sakura: "Sakura",
